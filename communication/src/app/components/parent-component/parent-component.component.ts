@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { ChildComponentComponent } from '../child-component/child-component.component';
+import { ChildInfo } from '../../interfaces/child-info';
 
 @Component({
   selector: 'app-parent-component',
@@ -8,8 +9,15 @@ import { ChildComponentComponent } from '../child-component/child-component.comp
 })
 export class ParentComponentComponent {
 
-  childName : string = `Tejas Joshi`;
-  childAge : number = 24;
+  childInformation : ChildInfo = {
+    name : '',
+    age : 0
+  };
+
+  receivedChildInfo(receivedChildInformation : ChildInfo) {
+    this.childInformation = receivedChildInformation;
+  }
+  
 }
 
 

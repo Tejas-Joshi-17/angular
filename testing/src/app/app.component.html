@@ -1,0 +1,28 @@
+<h1>Student Registration</h1>
+
+<form [formGroup]="myForm" (ngSubmit)="onSubmit()">
+
+  <label for="studentName">Enter Name :- 
+    <input type="text" id="studentName" formControlName="name">
+  </label>
+
+  <div formArrayName="skills">
+    <label for="skill">Skill :- </label>
+    <input type="text" id="skill" #skillValue>
+    <button type="button" (click)="addSkill(skillValue.value)">Add Skill</button>
+
+    <div class="skills-list">
+      @for (skill of skills.controls; track $index) {
+        <div class="skill-row">
+          <input [formControlName]="$index" placeholder="Enter Skill">
+          <button type="button" (click)="removeSkill($index)">Remove</button>
+        </div>
+      } @empty {
+        <p>No skills added yet</p>
+      }
+    </div>
+  </div>
+
+  <button type="submit">Submit</button>
+
+</form>

@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-contact',
@@ -8,4 +9,14 @@ import { Component } from '@angular/core';
 })
 export class ContactComponent {
 
+  constructor(private readonly router : Router) {
+    //
+  }
+
+  logout() {
+    this.router.navigate(['about']);
+  }
+
 }
+
+

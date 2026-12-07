@@ -1,8 +1,22 @@
 {
   "$schema": "./node_modules/json-server/schema.json",
   "account": [
-    { "id": "1", "title": "a title", "views": 100 },
-    { "id": "2", "title": "another title", "views": 200 }
+    { 
+      "id": "1", 
+      "accountStatus": "Active", 
+      "accountName" : "Tejas Joshi",
+      "accountNo" : "123456789",
+      "accountType" : "Saving",
+      "ifsc" : "DSAH12EW"
+    },
+    { 
+      "id": "2", 
+      "accountStatus": "Active", 
+      "accountName" : "Sachin Tendulkar",
+      "accountNo" : "918273645",
+      "accountType" : "Current",
+      "ifsc" : "DSA12E82"
+    }
   ],
   "comments": [
     { "id": "1", "text": "a comment about post 1", "postId": "1" },

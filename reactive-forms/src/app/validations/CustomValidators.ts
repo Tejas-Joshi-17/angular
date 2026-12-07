@@ -20,4 +20,7 @@ export class CustomValidators {
       return control.value?.includes(' ') ? { noSpace: true } : null;
     };
   }
+  
 }
+
+

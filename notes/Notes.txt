@@ -52,8 +52,11 @@ Important Commands :-
 
 11)  Create Angular-in-memory-web-api            :- npm install angular-in-memory-web-api@0.16.0
 
-12) Install Cookies   :-      npm install ngx-cookie-service --save
-13) Generate enviroment :-    ng g environments
-13) Generate guard :-         ng g guard <guardName>
+12)  Install Cookies   :-      npm install ngx-cookie-service --save
+13)  Generate enviroment :-    ng g environments
+13)  Generate guard :-         ng g guard <guardName>
+
+11)  Create Custom Pipes   :-   ng generate pipe <PipeName>
+12)  Create Custom Pipes   :-   ng generate pipe <FolderName>/<PipeName>
 
 --------------------------------------------------------------------------------------------------------------------------------------------------

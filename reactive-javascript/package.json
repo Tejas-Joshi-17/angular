@@ -1,0 +1,15 @@
+{
+  "name": "reactive-javascript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Tejas Joshi",
+  "license": "ISC",
+  "dependencies": {
+    "rxjs": "^7.8.2"
+  }
+}

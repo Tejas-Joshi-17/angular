@@ -1,6 +1,6 @@
 <h1>Template Reference Variable - using the ngModel</h1>
 
-<form>
+<!-- <form>
   <label for="pipe">Username :- </label>
 
   <input 
@@ -9,8 +9,8 @@
     required
     minlength="3"
     id="pipe"
-    [(ngModel)]="this.userName"
     #userModel="ngModel"
+    [(ngModel)]="this.userName"
   />
 
   <br><br>
@@ -22,4 +22,13 @@
   <p><b>Dirty:</b> {{ userModel.dirty }}</p>
 
   
+</form> -->
+
+
+
+
+<form #myForm="ngForm">
+  <input name="email" ngModel required>
 </form>
+
+<p>Form Valid: {{ myForm.valid }}</p>

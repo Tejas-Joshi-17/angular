@@ -1,9 +1,13 @@
 <h1>Account List</h1>
 
-@for (item of this.accountList; track $index) {
+@for (account of this.accountList; track $index) {
   <ul>
-    <li>Id :- {{item.id}}</li>
-    <li>Id :- {{item.title}}</li>
-    <li>Id :- {{item.views}}</li>
+    <li>Id :- {{account.id}}</li>
+    <li>Account status :- {{account.accountStatus}}</li>
+    <li>Account Name :- {{account.accountName}}</li>
+    <li>Account No :- {{account.accountNo}}</li>
+    <li>Account type :- {{account.accountType}}</li>
+    <li>IFSC :- {{account.ifsc}}</li>
   </ul>
 }
+

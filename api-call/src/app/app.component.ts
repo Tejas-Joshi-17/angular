@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { AccountServiceService } from './services/account-service.service';
+import { ListAccount } from './interfaces/list-account';
 
 @Component({
   selector: 'app-root',
@@ -10,14 +11,22 @@ import { AccountServiceService } from './services/account-service.service';
 })
 export class AppComponent implements OnInit {
   title = 'api-call';
-  accountList : any[] = [];
+  accountList : ListAccount[] = [];
 
   constructor(private readonly accountService : AccountServiceService) {}
 
   ngOnInit() {
-    this.accountService.getAccountList().subscribe((data:any[]) => {
-      this.accountList = data;
-    })
+    this.accountService.getAccountList().subscribe(
+      {
+        next : (response : ListAccount[]) => this.accountList = response,
+        error : (err : Error) => console.log(`Backend not working :- ${err.message}`),
+        complete : () => console.log(`Completed`)
+      }
+    )
   }
 
 }
+
+
+
+

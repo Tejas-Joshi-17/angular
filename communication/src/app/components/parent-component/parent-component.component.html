@@ -1,7 +1,9 @@
 <p>Welcome to Parent Component</p>
-<app-child-component 
-    [name]="childName"
-    [age]="childAge">
-</app-child-component>
+
+<app-child-component (childInfo)="this.receivedChildInfo($event)" ></app-child-component>
+
+<p>Child Name :- {{this.childInformation.name}}</p>
+<p>Child Age :- {{this.childInformation.age}}</p>
+
 
 
